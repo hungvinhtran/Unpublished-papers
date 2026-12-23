@@ -8,3 +8,5 @@ H. V. Tran, Nonconvergence of Vanishing Viscosity for Gradient-Coupled Hamiltonâ
 
 H. V. Tran, A PDE proof of the optimal convergence rate for periodic homogenization of convex Hamiltonâ€“Jacobi equations, unpublished. Date: November 18, 2026.
 
+
+H. V. Tran, Nonuniqueness for entire graph mean curvature flow. Date: December 23, 2026.
